@@ -23,22 +23,34 @@ product-requirement-workflow
   -> 真实接口开发
 ```
 
-## 安装到用户级 skills
+## 安装
+
+推荐直接使用 `skills` CLI 安装：
+
+```bash
+pnpx skills add https://github.com/DaHaiChen/product-workflow-skills.git
+```
+
+安装后重启 Claude Code，或重新打开一个 Claude Code 会话。
+
+## 手动安装到用户级 skills
 
 适合希望所有项目都能使用这些 skills 的场景。
 
 ```bash
+git clone https://github.com/DaHaiChen/product-workflow-skills.git
 mkdir -p ~/.claude/skills
-cp -R skills/* ~/.claude/skills/
+cp -R product-workflow-skills/skills/* ~/.claude/skills/
 ```
 
-## 安装到项目级 skills
+## 手动安装到项目级 skills
 
 适合只希望某个项目使用这些 skills 的场景。
 
 ```bash
+git clone https://github.com/DaHaiChen/product-workflow-skills.git /tmp/product-workflow-skills
 mkdir -p .claude/skills
-cp -R skills/* .claude/skills/
+cp -R /tmp/product-workflow-skills/skills/* .claude/skills/
 ```
 
 ## 目录结构
